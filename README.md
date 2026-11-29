@@ -2,7 +2,7 @@
 
 This repository contains a collection of simple control systems designed for teaching and demonstrating key concepts of control engineering and automation. 
 
-Each of such systems is a **SysteMINO**: a prototype that fits on a desk, simple to print, wire and program, typically paired with a digital twin that runs on a PC. All systems were designed and built by Alessandro Giuseppi for the classroom demos of the courses "Automazione" (automation), "Laboratorio di Automatica" (automatic control lab) and "Intelligent and Hybrid Control" that he teaches at Sapienza University of Rome.
+Each of such systems is a **SysteMINO**: a prototype that fits on a desk, simple to print, wire and program, typically paired with a digital twin that runs on a PC. All systems were designed and built by Alessandro Giuseppi for the classroom demos of the courses ["Automazione"](https://sites.google.com/diag.uniroma1.it/alessandro-giuseppi/teaching/automazione) (automation), ["Laboratorio di Automatica"](https://sites.google.com/diag.uniroma1.it/alessandro-giuseppi/teaching/laboratorio-di-automatica) (automatic control lab) and ["Intelligent and Hybrid Control"](https://sites.google.com/diag.uniroma1.it/alessandro-giuseppi/teaching/IHC) that he teaches at Sapienza University of Rome.
 
 Every SysteMINO was designed to be:
 - cost effective, preferring common components over superior, but niche, ones
@@ -50,3 +50,7 @@ Hoverino/
 
 - **Allowed:** using, building, changing and sharing them for research, teaching and personal use, giving credit: «SysteMINI, Alessandro Giuseppi», with a link to the repository.
 - **Not allowed:** commercial use. For that, contact the author.
+
+## Acknowledgements
+
+This work was partially funded and supported by [Automation Intelligence and Control](https://www.ai-co.eu) (AI-CO), a startup of Sapienza University of Rome.
