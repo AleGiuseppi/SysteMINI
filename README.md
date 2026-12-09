@@ -49,6 +49,13 @@ Hoverino/
 | <a href="https://github.com/GiovaGG/haptic-paddle-teleoperation-"><img src="images/haptic-paddle.jpg" width="110" alt="Photo of the haptic paddle: a blue printed paddle moved by hand, with the ultrasonic sensor of the slave arm in front of it"></a> | **Haptic paddle teleoperation**<br>Giovanni Gentiloni Silveri | [GiovaGG/haptic-paddle-teleoperation-](https://github.com/GiovaGG/haptic-paddle-teleoperation-) | A low-cost haptic paddle, driven by a DC motor, that teleoperates a LEGO arm moved by a servo. An ultrasonic sensor on the arm measures the distance from an obstacle, and the paddle resists more and more as the arm gets closer. Controlled by an Arduino Uno programmed from Simulink. |
 | <a href="https://github.com/MatteoP04ita/Levitatore"><img src="images/levitatore.jpg" width="110" alt="Photo of Levitatore: a transparent vertical tube with a red cap, on a transparent box with the electronics"></a> | **Levitatore**<br>Matteo Proietti | [MatteoP04ita/Levitatore](https://github.com/MatteoP04ita/Levitatore) | Air levitator: a table-tennis ball in a vertical tube, held up by the air of a blower and controlled by an Arduino Uno through a laser distance sensor. |
 
+## Related systems
+
+| Photo | Name | Link | Description |
+|---|---|---|---|
+| <a href="https://apmonitor.com/heat.htm"><img src="https://apmonitor.com/pdc/uploads/Main/tclab_transparent.png" width="150" alt="Photo of the TCLab: a blue shield with two transistors as heaters, plugged on an Arduino"></a> | **TCLab**<br>John Hedengren, Brigham Young University | [apmonitor.com/heat.htm](https://apmonitor.com/heat.htm) | Temperature Control Lab: an Arduino shield with two heaters and two temperature sensors, driven from Python, MATLAB or Simulink. A slow thermal plant, safe on any desk, for identification, PID and model predictive control. |
+| <a href="https://www.ba-bot.com"><img src="https://ba-bot.com/cdn/shop/files/ad_1_b.jpg?width=400" width="110" alt="Photo of BaBot: a hand drops an orange ball on a small plate held by three servo-driven legs"></a> | **BaBot**<br>Johan Link | [ba-bot.com](https://www.ba-bot.com)<br>[JohanLink/BABOT](https://github.com/JohanLink/BABOT) | Ball-balancing robot: three servo-driven arms tilt a plate to keep a ball still on it, while an array of infrared sensors under the plate tracks the ball. Sold as a kit, with code and 3D models freely available. |
+
 
 ## Licence
 
