@@ -45,7 +45,7 @@ Hoverino/
 
 ## List of systems designed by students over the years
 
-| Photo | Name | Description |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Photo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Description |
 |---|---|---|
 | <a href="https://github.com/GiovaGG/haptic-paddle-teleoperation-"><img src="images/haptic-paddle.jpg" width="110" alt="Photo of the haptic paddle: a blue printed paddle moved by hand, with the ultrasonic sensor of the slave arm in front of it"></a> | [**Haptic paddle teleoperation**](https://github.com/GiovaGG/haptic-paddle-teleoperation-)<br>Giovanni Gentiloni Silveri | A low-cost haptic paddle, driven by a DC motor, that teleoperates a LEGO arm moved by a servo. An ultrasonic sensor on the arm measures the distance from an obstacle, and the paddle resists more and more as the arm gets closer. Controlled by an Arduino Uno programmed from Simulink. |
 | <a href="https://github.com/MatteoP04ita/Levitatore"><img src="images/levitatore.jpg" width="110" alt="Photo of Levitatore: a transparent vertical tube with a red cap, on a transparent box with the electronics"></a> | [**Levitatore**](https://github.com/MatteoP04ita/Levitatore)<br>Matteo Proietti | Air levitator: a table-tennis ball in a vertical tube, held up by the air of a blower and controlled by an Arduino Uno through a laser distance sensor. |
