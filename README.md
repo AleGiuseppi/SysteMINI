@@ -10,7 +10,7 @@ Every SysteMINO was designed to be:
 - trivial to 3D print, using mostly PLA with no supports
 - modular, relegating advanced functions to addons and optional parts to print
 
-| SysteMINO | Description | Purpose |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SysteMINO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Purpose |
 |---|---|---|
 | [**Hoverino**](https://github.com/AleGiuseppi/Hoverino)<br><a href="https://github.com/AleGiuseppi/Hoverino"><img src="images/hoverino.jpg" width="170" alt="Render of Hoverino"></a> | Air levitator: a ball in a vertical tube, held up by the air of a blower and controlled by an Arduino Uno. | Used to demonstrate PID control on a real plant: what each term does, sensor faults, and a digital twin on the PC. |
 | **Misurino**<br>*TBC*<br><img src="images/misurino.jpg" width="150" alt="Photo of the Misurino prototype: an ultrasonic sensor on a servo, in a red printed mount on an Arduino"> | An ultrasonic distance sensor on a servo, sweeping like a sonar, paired with an IMU. | Sensors, measurement and signal conditioning: noise, outliers, and moving-average, exponential and median filters. |
@@ -53,10 +53,10 @@ Hoverino/
 
 ## Related systems
 
-| Photo | Name | Link | Description |
-|---|---|---|---|
-| <a href="https://apmonitor.com/heat.htm"><img src="https://apmonitor.com/pdc/uploads/Main/tclab_transparent.png" width="150" alt="Photo of the TCLab: a blue shield with two transistors as heaters, plugged on an Arduino"></a> | **TCLab**<br>John Hedengren, Brigham Young University | [apmonitor.com/heat.htm](https://apmonitor.com/heat.htm) | Temperature Control Lab: an Arduino shield with two heaters and two temperature sensors, driven from Python, MATLAB or Simulink. A slow thermal plant, safe on any desk, for identification, PID and model predictive control. |
-| <a href="https://www.ba-bot.com"><img src="https://ba-bot.com/cdn/shop/files/ad_1_b.jpg?width=400" width="110" alt="Photo of BaBot: a hand drops an orange ball on a small plate held by three servo-driven legs"></a> | **BaBot**<br>Johan Link | [ba-bot.com](https://www.ba-bot.com)<br>[JohanLink/BABOT](https://github.com/JohanLink/BABOT) | Ball-balancing robot: three servo-driven arms tilt a plate to keep a ball still on it, while an array of infrared sensors under the plate tracks the ball. Sold as a kit, with code and 3D models freely available. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Photo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Description |
+|---|---|---|
+| <a href="https://apmonitor.com/heat.htm"><img src="https://apmonitor.com/pdc/uploads/Main/tclab_transparent.png" width="150" alt="Photo of the TCLab: a blue shield with two transistors as heaters, plugged on an Arduino"></a> | [**TCLab**](https://apmonitor.com/heat.htm)<br>John Hedengren, Brigham Young University | Temperature Control Lab: an Arduino shield with two heaters and two temperature sensors, driven from Python, MATLAB or Simulink. A slow thermal plant, safe on any desk, for identification, PID and model predictive control. |
+| <a href="https://www.ba-bot.com"><img src="https://ba-bot.com/cdn/shop/files/ad_1_b.jpg?width=400" width="110" alt="Photo of BaBot: a hand drops an orange ball on a small plate held by three servo-driven legs"></a> | [**BaBot**](https://www.ba-bot.com)<br>Johan Link<br>[JohanLink/BABOT](https://github.com/JohanLink/BABOT) | Ball-balancing robot: three servo-driven arms tilt a plate to keep a ball still on it, while an array of infrared sensors under the plate tracks the ball. Sold as a kit, with code and 3D models freely available. |
 
 
 ## Licence
